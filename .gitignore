@@ -1,0 +1,5 @@
+# Local source/spec files not needed on GitHub Pages
+spec_md.md
+photo_2026-12-06_21-48-06.jpg
+.DS_Store
+Thumbs.db
